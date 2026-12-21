@@ -1,0 +1,52 @@
+name: Ten-year republish
+
+on:
+  schedule:
+    # Twice a day (UTC). GitHub can delay scheduled runs; the script catches up
+    # any time after Dec 21 of a decade year if the exact day was missed.
+    - cron: '17 1 * * *'
+    - cron: '43 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ten-year-republish
+  cancel-in-progress: false
+
+jobs:
+  check-and-republish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install requests
+        run: python -m pip install --disable-pip-version-check requests
+
+      - name: Check date, republish if due, heartbeat
+        env:
+          DEEDPAGE_TOKEN: ${{ secrets.DEEDPAGE_TOKEN }}
+        run: python scripts/cloud_decade_republish.py
+
+      - name: Commit state and site changes
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "time capsule: state update $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "no changes to commit"
+          fi
