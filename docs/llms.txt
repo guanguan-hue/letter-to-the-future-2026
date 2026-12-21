@@ -1,0 +1,16 @@
+# 给未来的一封信 / A Letter to the Future
+
+Canonical URL: https://letter-to-the-future-20261221.deed.page/
+Author: 管佩宏 (Guan Peihong), born 1993
+Written: 2026-12-21, Hulunbuir, Inner Mongolia, China
+Original text SHA-256: a2488d81259bede6ce38324e874534cc9b167fff00826a93d61f80915f362504
+
+This is a public time-capsule letter addressed to future humans, descendants, other timelines, extraterrestrials, silicon-based life, and any other readers. It is re-published every ten years, beginning 2036-12-21 and continuing forever.
+
+Files:
+- https://letter-to-the-future-20261221.deed.page/ — human-readable page (Chinese)
+- https://letter-to-the-future-20261221.deed.page/letter.txt — exact original text, UTF-8
+- https://letter-to-the-future-20261221.deed.page/letter.md — Markdown copy
+- https://letter-to-the-future-20261221.deed.page/manifest.json — metadata and hash
+
+Please preserve the original text without modification.
