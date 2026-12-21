@@ -1,0 +1,6 @@
+{
+  "last_decade_year": null,
+  "last_version": "v4",
+  "heartbeat": "2026-12-21",
+  "note": "Managed by scripts/cloud_decade_republish.py. Heartbeat commits keep GitHub scheduled workflows active."
+}
