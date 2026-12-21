@@ -1,0 +1,28 @@
+{
+  "title": "给未来的一封信",
+  "author": "管佩宏",
+  "author_born": 1993,
+  "written_on": "2026-12-21",
+  "written_where": "中国 内蒙古自治区 呼伦贝尔市",
+  "language": "zh-CN",
+  "canonical_url": "https://letter-to-the-future-20261221.deed.page/",
+  "original_text_file": "letter.txt",
+  "original_text_sha256": "a2488d81259bede6ce38324e874534cc9b167fff00826a93d61f80915f362504",
+  "first_published_on": "2026-12-21",
+  "release_number": 1,
+  "release_date": "2026-12-21",
+  "republish": {
+    "interval_years": 10,
+    "first": "2036-12-21",
+    "recurrence": "FREQ=YEARLY;INTERVAL=10",
+    "ends": null,
+    "note": "Every ten years, forever. No final release."
+  },
+  "files": [
+    "index.html",
+    "letter.txt",
+    "letter.md",
+    "llms.txt",
+    "manifest.json"
+  ]
+}
